@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo da Ciência</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #002855;
+      color: white;
+      text-align: center;
+      padding-bottom: 1rem;
+    }
+
+    header img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    nav {
+      background: #004aad;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    main {
+      background: white;
+      margin: 2rem auto;
+      padding: 2rem;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      color: #002855;
+      border-bottom: 2px solid #004aad;
+      padding-bottom: 0.3rem;
+    }
+
+    .area, .cientista {
+      display: none;
+    }
+
+    .ativo {
+      display: block;
+    }
+
+    .botoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .botoes button {
+      background: #004aad;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .botoes button:hover {
+      background: #ff6600;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #002855;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://lh3.googleusercontent.com/gg/AIJ2gl9zUL--d4bLQQN_bN49Jj3rvXBOnWwUhPCn0iktMM_jwF8DT4-eBHStxLiK9Mh0WDIGahwt_0ioBU5lMI-AvVt6TaxEDXowYWv6tWJd3B-uzqrKeeMOqqz1X1qWrt3n6yEWxfHGxV9pZg1ALPijzTa_0tlocx58hpOXw3Nt4cumnlFf8gqUZvDc0BX4WFyiDTdSN6GK3nX5Jl2EC1Ed4nK-EVVa47Z_sgFuvbHJ8kK18GgnaPbY42ABK3kCEbi4mkoQOFwm0sWHHwmWC1iQOnAgDb1J0RS1V_WDSx0MiIop-crvnfxtbr8qRNsYzKNWDIzuk07gBkPSNLsWShnfDRs=s1024-rj" alt="Banner do Mundo da Ciência">
+    <h1>Mundo da Ciência</h1>
+  </header>
+
+  <nav>
+    <a href="#" onclick="mostrar('inicio')">Início</a>
+    <a href="#" onclick="mostrar('areas')">Áreas da Ciência</a>
+    <a href="#" onclick="mostrar('sobre')">Sobre</a>
+  </nav>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="inicio" class="ativo">
+      <h2>Bem-vindo ao Mundo da Ciência 🔬</h2>
+      <p>Descubra as principais áreas da ciência e conheça os cientistas que transformaram o mundo com suas descobertas. Explore, aprenda e inspire-se!</p>
+    </section>
+
+    <!-- ÁREAS -->
+    <section id="areas" class="area">
+      <h2>Áreas da Ciência</h2>
+      <div class="botoes">
+        <button onclick="mostrarArea('fisica')">Física</button>
+        <button onclick="mostrarArea('quimica')">Química</button>
+        <button onclick="mostrarArea('biologia')">Biologia</button>
+        <button onclick="mostrarArea('astronomia')">Astronomia</button>
+        <button onclick="mostrarArea('geologia')">Geologia</button>
+      </div>
+
+      <div id="fisica" class="cientista">
+        <h3>Física</h3>
+        <ul>
+          <li><strong>Albert Einstein</strong> — Teoria da Relatividade.</li>
+          <li><strong>Isaac Newton</strong> — Leis do Movimento e Gravitação Universal.</li>
+          <li><strong>Galileu Galilei</strong> — Pai da Física Experimental.</li>
+        </ul>
+      </div>
+
+      <div id="quimica" class="cientista">
+        <h3>Química</h3>
+        <ul>
+          <li><strong>Marie Curie</strong> — Descobriu o polônio e o rádio.</li>
+          <li><strong>Dmitri Mendeleev</strong> — Criador da Tabela Periódica.</li>
+          <li><strong>Antoine Lavoisier</strong> — Pai da Química Moderna.</li>
+        </ul>
+      </div>
+
+      <div id="biologia" class="cientista">
+        <h3>Biologia</h3>
+        <ul>
+          <li><strong>Charles Darwin</strong> — Teoria da Evolução.</li>
+          <li><strong>Gregor Mendel</strong> — Pai da Genética.</li>
+          <li><strong>Louis Pasteur</strong> — Criou a vacina da raiva e a pasteurização.</li>
+        </ul>
+      </div>
+
+      <div id="astronomia" class="cientista">
+        <h3>Astronomia</h3>
+        <ul>
+          <li><strong>Nicolau Copérnico</strong> — Modelo heliocêntrico do universo.</li>
+          <li><strong>Johannes Kepler</strong> — Leis dos movimentos planetários.</li>
+          <li><strong>Carl Sagan</strong> — Popularizou a astronomia moderna.</li>
+        </ul>
+      </div>
+
+      <div id="geologia" class="cientista">
+        <h3>Geologia</h3>
+        <ul>
+          <li><strong>Charles Lyell</strong> — Fundador da geologia moderna.</li>
+          <li><strong>Alfred Wegener</strong> — Teoria da Deriva Continental.</li>
+          <li><strong>Mary Anning</strong> — Descobriu fósseis fundamentais na paleontologia.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="area">
+      <h2>Sobre</h2>
+      <p>Este projeto foi criado por <strong>Douglas</strong> para divulgar o conhecimento científico de forma simples e inspiradora. 🌎</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Douglas — Mundo da Ciência</p>
+  </footer>
+
+  <script>
+    function mostrar(id) {
+      document.querySelectorAll('main section').forEach(sec => sec.classList.remove('ativo'));
+      document.getElementById(id).classList.add('ativo');
+      document.querySelectorAll('.cientista').forEach(c => c.style.display = 'none');
+    }
+
+    function mostrarArea(area) {
+      document.querySelectorAll('.cientista').forEach(c => c.style.display = 'none');
+      document.getElementById(area).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
